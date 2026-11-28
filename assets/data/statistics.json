@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "lastUpdated": "2026-11-28T17:57:44.778Z",
+    "lastUpdated": "2026-11-28T23:32:17.432Z",
     "version": "1.0.0",
-    "totalUsers": 16784
+    "totalUsers": 16785
   },
   "pageViews": {
-    "total": 50352,
+    "total": 50355,
     "pages": {
       "/": 0,
       "/cv": 0,
       "/code": 0,
       "/gallery": 0,
       "cv": 7208,
-      "code": 27321,
+      "code": 27322,
       "gallery": 7208
     },
     "notebooks": {
@@ -29,14 +29,14 @@
     }
   },
   "likes": {
-    "total": 10131,
+    "total": 10132,
     "notebooks": {
       "hands-on-transformer/bigram.ipynb": 1397,
       "modern-infra/warmup.ipynb": 705,
       "modern-infra/flash-attn.ipynb": 742,
       "math-demo/attention.ipynb": 1407,
       "modern-arch/aevb.ipynb": 1449,
-      "rl-demo/ppo.ipynb": 768,
+      "rl-demo/ppo.ipynb": 769,
       "hands-on-transformer/transformer.ipynb": 1438,
       "pytorch-basic/pt-basic.ipynb": 759,
       "algorithm/twosum.ipynb": 763,
@@ -1545,10 +1545,10 @@
       "uniqueUsers": 3
     },
     "2026-11-28": {
-      "views": 27,
+      "views": 30,
       "likes": 0,
-      "uniqueUsers": 6
+      "uniqueUsers": 9
     }
   },
-  "userSessions": 21613
+  "userSessions": 21615
 }
