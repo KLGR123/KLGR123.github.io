@@ -1,24 +1,24 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-05T22:09:41.714Z",
+    "lastUpdated": "2026-12-06T03:41:47.237Z",
     "version": "1.0.0",
     "totalUsers": 16819
   },
   "pageViews": {
-    "total": 50457,
+    "total": 50459,
     "pages": {
       "/": 0,
       "/cv": 0,
       "/code": 0,
       "/gallery": 0,
       "cv": 7223,
-      "code": 27377,
+      "code": 27378,
       "gallery": 7223
     },
     "notebooks": {
       "modern-arch/aevb.ipynb": 5597,
       "rl-demo/ppo.ipynb": 5616,
-      "hands-on-transformer/transformer.ipynb": 5617,
+      "hands-on-transformer/transformer.ipynb": 5620,
       "modern-infra/warmup.ipynb": 5447,
       "modern-infra/flash-attn.ipynb": 5529,
       "math-demo/attention.ipynb": 5623,
@@ -44,11 +44,6 @@
     }
   },
   "dailyStats": {
-    "2026-02-08": {
-      "views": 170,
-      "likes": 0,
-      "uniqueUsers": 43
-    },
     "2026-02-09": {
       "views": 143,
       "likes": 0,
@@ -1548,7 +1543,12 @@
       "views": 21,
       "likes": 0,
       "uniqueUsers": 6
+    },
+    "2026-12-06": {
+      "views": 2,
+      "likes": 0,
+      "uniqueUsers": 1
     }
   },
-  "userSessions": 21661
+  "userSessions": 21662
 }
