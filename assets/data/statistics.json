@@ -1,19 +1,19 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-08T03:59:39.038Z",
+    "lastUpdated": "2026-12-08T15:22:20.222Z",
     "version": "1.0.0",
-    "totalUsers": 16832
+    "totalUsers": 16837
   },
   "pageViews": {
-    "total": 50497,
+    "total": 50512,
     "pages": {
       "/": 0,
       "/cv": 0,
       "/code": 0,
       "/gallery": 0,
-      "cv": 7229,
-      "code": 27399,
-      "gallery": 7229
+      "cv": 7232,
+      "code": 27408,
+      "gallery": 7232
     },
     "notebooks": {
       "modern-arch/aevb.ipynb": 5603,
@@ -21,23 +21,23 @@
       "hands-on-transformer/transformer.ipynb": 5622,
       "modern-infra/warmup.ipynb": 5450,
       "modern-infra/flash-attn.ipynb": 5532,
-      "math-demo/attention.ipynb": 5628,
-      "pytorch-basic/pt-basic.ipynb": 5666,
+      "math-demo/attention.ipynb": 5629,
+      "pytorch-basic/pt-basic.ipynb": 5669,
       "hands-on-transformer/bigram.ipynb": 5611,
       "algorithm/twosum.ipynb": 5567,
-      "optimizer/adamw.ipynb": 5493
+      "optimizer/adamw.ipynb": 5494
     }
   },
   "likes": {
-    "total": 10155,
+    "total": 10157,
     "notebooks": {
       "hands-on-transformer/bigram.ipynb": 1399,
       "modern-infra/warmup.ipynb": 707,
       "modern-infra/flash-attn.ipynb": 744,
       "math-demo/attention.ipynb": 1411,
       "modern-arch/aevb.ipynb": 1451,
-      "rl-demo/ppo.ipynb": 770,
-      "hands-on-transformer/transformer.ipynb": 1443,
+      "rl-demo/ppo.ipynb": 771,
+      "hands-on-transformer/transformer.ipynb": 1444,
       "pytorch-basic/pt-basic.ipynb": 759,
       "algorithm/twosum.ipynb": 766,
       "optimizer/adamw.ipynb": 725
@@ -1545,10 +1545,10 @@
       "uniqueUsers": 4
     },
     "2026-12-08": {
-      "views": 2,
+      "views": 17,
       "likes": 0,
-      "uniqueUsers": 3
+      "uniqueUsers": 6
     }
   },
-  "userSessions": 21675
+  "userSessions": 21680
 }
