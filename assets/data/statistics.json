@@ -1,41 +1,41 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-14T16:55:11.581Z",
+    "lastUpdated": "2026-12-15T13:09:50.736Z",
     "version": "1.0.0",
-    "totalUsers": 16854
+    "totalUsers": 16860
   },
   "pageViews": {
-    "total": 50562,
+    "total": 50580,
     "pages": {
       "/": 0,
       "/cv": 0,
       "/code": 0,
       "/gallery": 0,
-      "cv": 7237,
-      "code": 27433,
-      "gallery": 7237
+      "cv": 7240,
+      "code": 27443,
+      "gallery": 7240
     },
     "notebooks": {
-      "modern-arch/aevb.ipynb": 5612,
-      "rl-demo/ppo.ipynb": 5630,
-      "hands-on-transformer/transformer.ipynb": 5629,
+      "modern-arch/aevb.ipynb": 5615,
+      "rl-demo/ppo.ipynb": 5632,
+      "hands-on-transformer/transformer.ipynb": 5632,
       "modern-infra/warmup.ipynb": 5455,
       "modern-infra/flash-attn.ipynb": 5540,
       "math-demo/attention.ipynb": 5641,
       "pytorch-basic/pt-basic.ipynb": 5673,
       "hands-on-transformer/bigram.ipynb": 5618,
-      "algorithm/twosum.ipynb": 5569,
+      "algorithm/twosum.ipynb": 5570,
       "optimizer/adamw.ipynb": 5508
     }
   },
   "likes": {
-    "total": 10169,
+    "total": 10173,
     "notebooks": {
-      "hands-on-transformer/bigram.ipynb": 1402,
-      "modern-infra/warmup.ipynb": 708,
+      "hands-on-transformer/bigram.ipynb": 1403,
+      "modern-infra/warmup.ipynb": 709,
       "modern-infra/flash-attn.ipynb": 744,
-      "math-demo/attention.ipynb": 1414,
-      "modern-arch/aevb.ipynb": 1453,
+      "math-demo/attention.ipynb": 1415,
+      "modern-arch/aevb.ipynb": 1454,
       "rl-demo/ppo.ipynb": 771,
       "hands-on-transformer/transformer.ipynb": 1445,
       "pytorch-basic/pt-basic.ipynb": 759,
@@ -44,11 +44,6 @@
     }
   },
   "dailyStats": {
-    "2026-02-17": {
-      "views": 148,
-      "likes": 0,
-      "uniqueUsers": 37
-    },
     "2026-02-18": {
       "views": 146,
       "likes": 0,
@@ -1548,7 +1543,12 @@
       "views": 10,
       "likes": 0,
       "uniqueUsers": 5
+    },
+    "2026-12-15": {
+      "views": 18,
+      "likes": 0,
+      "uniqueUsers": 2
     }
   },
-  "userSessions": 21701
+  "userSessions": 21703
 }
