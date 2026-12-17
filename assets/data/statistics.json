@@ -1,45 +1,45 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-17T04:50:36.497Z",
+    "lastUpdated": "2026-12-17T11:27:38.194Z",
     "version": "1.0.0",
-    "totalUsers": 16870
+    "totalUsers": 16876
   },
   "pageViews": {
-    "total": 50612,
+    "total": 50629,
     "pages": {
       "/": 0,
       "/cv": 0,
       "/code": 0,
       "/gallery": 0,
-      "cv": 7245,
-      "code": 27461,
-      "gallery": 7245
+      "cv": 7248,
+      "code": 27471,
+      "gallery": 7248
     },
     "notebooks": {
-      "modern-arch/aevb.ipynb": 5618,
+      "modern-arch/aevb.ipynb": 5619,
       "rl-demo/ppo.ipynb": 5635,
-      "hands-on-transformer/transformer.ipynb": 5632,
-      "modern-infra/warmup.ipynb": 5455,
-      "modern-infra/flash-attn.ipynb": 5542,
-      "math-demo/attention.ipynb": 5642,
-      "pytorch-basic/pt-basic.ipynb": 5678,
-      "hands-on-transformer/bigram.ipynb": 5621,
+      "hands-on-transformer/transformer.ipynb": 5633,
+      "modern-infra/warmup.ipynb": 5457,
+      "modern-infra/flash-attn.ipynb": 5543,
+      "math-demo/attention.ipynb": 5644,
+      "pytorch-basic/pt-basic.ipynb": 5679,
+      "hands-on-transformer/bigram.ipynb": 5622,
       "algorithm/twosum.ipynb": 5570,
       "optimizer/adamw.ipynb": 5511
     }
   },
   "likes": {
-    "total": 10176,
+    "total": 10182,
     "notebooks": {
-      "hands-on-transformer/bigram.ipynb": 1403,
-      "modern-infra/warmup.ipynb": 709,
-      "modern-infra/flash-attn.ipynb": 744,
-      "math-demo/attention.ipynb": 1415,
+      "hands-on-transformer/bigram.ipynb": 1404,
+      "modern-infra/warmup.ipynb": 710,
+      "modern-infra/flash-attn.ipynb": 745,
+      "math-demo/attention.ipynb": 1416,
       "modern-arch/aevb.ipynb": 1455,
       "rl-demo/ppo.ipynb": 771,
-      "hands-on-transformer/transformer.ipynb": 1446,
+      "hands-on-transformer/transformer.ipynb": 1447,
       "pytorch-basic/pt-basic.ipynb": 759,
-      "algorithm/twosum.ipynb": 768,
+      "algorithm/twosum.ipynb": 769,
       "optimizer/adamw.ipynb": 726
     }
   },
@@ -1545,10 +1545,10 @@
       "uniqueUsers": 7
     },
     "2026-12-17": {
-      "views": 3,
+      "views": 20,
       "likes": 0,
-      "uniqueUsers": 3
+      "uniqueUsers": 6
     }
   },
-  "userSessions": 21718
+  "userSessions": 21721
 }
