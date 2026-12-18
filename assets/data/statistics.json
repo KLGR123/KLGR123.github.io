@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-18T01:14:16.080Z",
+    "lastUpdated": "2026-12-18T07:47:55.569Z",
     "version": "1.0.0",
-    "totalUsers": 16883
+    "totalUsers": 16884
   },
   "pageViews": {
-    "total": 50651,
+    "total": 50653,
     "pages": {
       "/": 0,
       "/cv": 0,
       "/code": 0,
       "/gallery": 0,
       "cv": 7251,
-      "code": 27483,
+      "code": 27484,
       "gallery": 7251
     },
     "notebooks": {
@@ -25,15 +25,15 @@
       "pytorch-basic/pt-basic.ipynb": 5679,
       "hands-on-transformer/bigram.ipynb": 5627,
       "algorithm/twosum.ipynb": 5574,
-      "optimizer/adamw.ipynb": 5511
+      "optimizer/adamw.ipynb": 5514
     }
   },
   "likes": {
-    "total": 10184,
+    "total": 10185,
     "notebooks": {
       "hands-on-transformer/bigram.ipynb": 1405,
       "modern-infra/warmup.ipynb": 710,
-      "modern-infra/flash-attn.ipynb": 745,
+      "modern-infra/flash-attn.ipynb": 746,
       "math-demo/attention.ipynb": 1416,
       "modern-arch/aevb.ipynb": 1456,
       "rl-demo/ppo.ipynb": 771,
@@ -1545,10 +1545,10 @@
       "uniqueUsers": 12
     },
     "2026-12-18": {
-      "views": 3,
+      "views": 5,
       "likes": 0,
-      "uniqueUsers": 3
+      "uniqueUsers": 6
     }
   },
-  "userSessions": 21729
+  "userSessions": 21732
 }
