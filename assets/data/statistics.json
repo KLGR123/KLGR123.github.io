@@ -1,44 +1,44 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-23T04:57:50.912Z",
+    "lastUpdated": "2026-12-23T12:06:14.638Z",
     "version": "1.0.0",
-    "totalUsers": 16921
+    "totalUsers": 16927
   },
   "pageViews": {
-    "total": 50765,
+    "total": 50783,
     "pages": {
       "/": 0,
       "/cv": 0,
       "/code": 0,
       "/gallery": 0,
-      "cv": 7265,
-      "code": 27541,
-      "gallery": 7265
+      "cv": 7268,
+      "code": 27551,
+      "gallery": 7268
     },
     "notebooks": {
-      "modern-arch/aevb.ipynb": 5636,
-      "rl-demo/ppo.ipynb": 5648,
+      "modern-arch/aevb.ipynb": 5638,
+      "rl-demo/ppo.ipynb": 5649,
       "hands-on-transformer/transformer.ipynb": 5645,
-      "modern-infra/warmup.ipynb": 5487,
-      "modern-infra/flash-attn.ipynb": 5557,
-      "math-demo/attention.ipynb": 5666,
-      "pytorch-basic/pt-basic.ipynb": 5689,
+      "modern-infra/warmup.ipynb": 5489,
+      "modern-infra/flash-attn.ipynb": 5558,
+      "math-demo/attention.ipynb": 5668,
+      "pytorch-basic/pt-basic.ipynb": 5690,
       "hands-on-transformer/bigram.ipynb": 5633,
       "algorithm/twosum.ipynb": 5586,
-      "optimizer/adamw.ipynb": 5526
+      "optimizer/adamw.ipynb": 5527
     }
   },
   "likes": {
-    "total": 10208,
+    "total": 10210,
     "notebooks": {
       "hands-on-transformer/bigram.ipynb": 1408,
       "modern-infra/warmup.ipynb": 714,
       "modern-infra/flash-attn.ipynb": 749,
       "math-demo/attention.ipynb": 1418,
       "modern-arch/aevb.ipynb": 1458,
-      "rl-demo/ppo.ipynb": 771,
+      "rl-demo/ppo.ipynb": 772,
       "hands-on-transformer/transformer.ipynb": 1448,
-      "pytorch-basic/pt-basic.ipynb": 761,
+      "pytorch-basic/pt-basic.ipynb": 762,
       "algorithm/twosum.ipynb": 774,
       "optimizer/adamw.ipynb": 727
     }
@@ -1545,10 +1545,10 @@
       "uniqueUsers": 8
     },
     "2026-12-23": {
-      "views": 3,
+      "views": 21,
       "likes": 0,
-      "uniqueUsers": 2
+      "uniqueUsers": 5
     }
   },
-  "userSessions": 21794
+  "userSessions": 21795
 }
