@@ -1,45 +1,45 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-27T08:16:41.625Z",
+    "lastUpdated": "2026-12-27T15:53:19.005Z",
     "version": "1.0.0",
-    "totalUsers": 16954
+    "totalUsers": 16959
   },
   "pageViews": {
-    "total": 50862,
+    "total": 50879,
     "pages": {
       "/": 0,
       "/cv": 0,
       "/code": 0,
       "/gallery": 0,
-      "cv": 7276,
-      "code": 27591,
-      "gallery": 7276
+      "cv": 7279,
+      "code": 27601,
+      "gallery": 7279
     },
     "notebooks": {
       "modern-arch/aevb.ipynb": 5651,
       "rl-demo/ppo.ipynb": 5657,
-      "hands-on-transformer/transformer.ipynb": 5652,
+      "hands-on-transformer/transformer.ipynb": 5653,
       "modern-infra/warmup.ipynb": 5499,
-      "modern-infra/flash-attn.ipynb": 5570,
+      "modern-infra/flash-attn.ipynb": 5573,
       "math-demo/attention.ipynb": 5679,
-      "pytorch-basic/pt-basic.ipynb": 5698,
-      "hands-on-transformer/bigram.ipynb": 5644,
-      "algorithm/twosum.ipynb": 5595,
-      "optimizer/adamw.ipynb": 5537
+      "pytorch-basic/pt-basic.ipynb": 5701,
+      "hands-on-transformer/bigram.ipynb": 5645,
+      "algorithm/twosum.ipynb": 5597,
+      "optimizer/adamw.ipynb": 5540
     }
   },
   "likes": {
-    "total": 10225,
+    "total": 10228,
     "notebooks": {
       "hands-on-transformer/bigram.ipynb": 1408,
       "modern-infra/warmup.ipynb": 715,
       "modern-infra/flash-attn.ipynb": 751,
-      "math-demo/attention.ipynb": 1421,
+      "math-demo/attention.ipynb": 1422,
       "modern-arch/aevb.ipynb": 1461,
       "rl-demo/ppo.ipynb": 772,
       "hands-on-transformer/transformer.ipynb": 1449,
-      "pytorch-basic/pt-basic.ipynb": 765,
-      "algorithm/twosum.ipynb": 774,
+      "pytorch-basic/pt-basic.ipynb": 766,
+      "algorithm/twosum.ipynb": 775,
       "optimizer/adamw.ipynb": 729
     }
   },
@@ -1545,10 +1545,10 @@
       "uniqueUsers": 6
     },
     "2026-12-27": {
-      "views": 4,
+      "views": 21,
       "likes": 0,
-      "uniqueUsers": 6
+      "uniqueUsers": 8
     }
   },
-  "userSessions": 21849
+  "userSessions": 21851
 }
