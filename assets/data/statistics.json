@@ -1,43 +1,43 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-29T02:10:47.789Z",
+    "lastUpdated": "2026-12-29T10:29:03.639Z",
     "version": "1.0.0",
-    "totalUsers": 16965
+    "totalUsers": 16966
   },
   "pageViews": {
-    "total": 50895,
+    "total": 50900,
     "pages": {
       "/": 0,
       "/cv": 0,
       "/code": 0,
       "/gallery": 0,
-      "cv": 7280,
-      "code": 27609,
-      "gallery": 7280
+      "cv": 7281,
+      "code": 27612,
+      "gallery": 7281
     },
     "notebooks": {
       "modern-arch/aevb.ipynb": 5653,
-      "rl-demo/ppo.ipynb": 5660,
+      "rl-demo/ppo.ipynb": 5661,
       "hands-on-transformer/transformer.ipynb": 5659,
-      "modern-infra/warmup.ipynb": 5499,
+      "modern-infra/warmup.ipynb": 5501,
       "modern-infra/flash-attn.ipynb": 5574,
-      "math-demo/attention.ipynb": 5682,
+      "math-demo/attention.ipynb": 5684,
       "pytorch-basic/pt-basic.ipynb": 5702,
       "hands-on-transformer/bigram.ipynb": 5647,
       "algorithm/twosum.ipynb": 5601,
-      "optimizer/adamw.ipynb": 5543
+      "optimizer/adamw.ipynb": 5544
     }
   },
   "likes": {
-    "total": 10233,
+    "total": 10237,
     "notebooks": {
-      "hands-on-transformer/bigram.ipynb": 1410,
+      "hands-on-transformer/bigram.ipynb": 1411,
       "modern-infra/warmup.ipynb": 716,
-      "modern-infra/flash-attn.ipynb": 751,
-      "math-demo/attention.ipynb": 1422,
+      "modern-infra/flash-attn.ipynb": 752,
+      "math-demo/attention.ipynb": 1423,
       "modern-arch/aevb.ipynb": 1461,
       "rl-demo/ppo.ipynb": 772,
-      "hands-on-transformer/transformer.ipynb": 1449,
+      "hands-on-transformer/transformer.ipynb": 1450,
       "pytorch-basic/pt-basic.ipynb": 766,
       "algorithm/twosum.ipynb": 776,
       "optimizer/adamw.ipynb": 730
@@ -1545,10 +1545,10 @@
       "uniqueUsers": 5
     },
     "2026-12-29": {
-      "views": 4,
+      "views": 9,
       "likes": 0,
-      "uniqueUsers": 3
+      "uniqueUsers": 6
     }
   },
-  "userSessions": 21864
+  "userSessions": 21866
 }
