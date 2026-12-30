@@ -1,43 +1,43 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-30T07:39:06.745Z",
+    "lastUpdated": "2026-12-30T15:48:12.271Z",
     "version": "1.0.0",
-    "totalUsers": 16969
+    "totalUsers": 16975
   },
   "pageViews": {
-    "total": 50907,
+    "total": 50925,
     "pages": {
       "/": 0,
       "/cv": 0,
       "/code": 0,
       "/gallery": 0,
-      "cv": 7281,
-      "code": 27615,
-      "gallery": 7281
+      "cv": 7284,
+      "code": 27625,
+      "gallery": 7284
     },
     "notebooks": {
       "modern-arch/aevb.ipynb": 5653,
-      "rl-demo/ppo.ipynb": 5661,
-      "hands-on-transformer/transformer.ipynb": 5664,
-      "modern-infra/warmup.ipynb": 5502,
+      "rl-demo/ppo.ipynb": 5662,
+      "hands-on-transformer/transformer.ipynb": 5666,
+      "modern-infra/warmup.ipynb": 5505,
       "modern-infra/flash-attn.ipynb": 5574,
-      "math-demo/attention.ipynb": 5684,
-      "pytorch-basic/pt-basic.ipynb": 5702,
+      "math-demo/attention.ipynb": 5685,
+      "pytorch-basic/pt-basic.ipynb": 5703,
       "hands-on-transformer/bigram.ipynb": 5650,
-      "algorithm/twosum.ipynb": 5601,
-      "optimizer/adamw.ipynb": 5547
+      "algorithm/twosum.ipynb": 5603,
+      "optimizer/adamw.ipynb": 5548
     }
   },
   "likes": {
-    "total": 10244,
+    "total": 10247,
     "notebooks": {
-      "hands-on-transformer/bigram.ipynb": 1412,
+      "hands-on-transformer/bigram.ipynb": 1413,
       "modern-infra/warmup.ipynb": 716,
       "modern-infra/flash-attn.ipynb": 752,
-      "math-demo/attention.ipynb": 1425,
+      "math-demo/attention.ipynb": 1426,
       "modern-arch/aevb.ipynb": 1461,
       "rl-demo/ppo.ipynb": 773,
-      "hands-on-transformer/transformer.ipynb": 1451,
+      "hands-on-transformer/transformer.ipynb": 1452,
       "pytorch-basic/pt-basic.ipynb": 766,
       "algorithm/twosum.ipynb": 778,
       "optimizer/adamw.ipynb": 730
@@ -1545,10 +1545,10 @@
       "uniqueUsers": 8
     },
     "2026-12-30": {
-      "views": 5,
+      "views": 23,
       "likes": 0,
-      "uniqueUsers": 3
+      "uniqueUsers": 5
     }
   },
-  "userSessions": 21876
+  "userSessions": 21877
 }
